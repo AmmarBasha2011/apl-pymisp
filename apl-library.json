@@ -1,0 +1,18 @@
+{
+  "name": "pymisp",
+  "version": "1.0.0",
+  "title": "مكتبة pymisp للغة APL",
+  "description": "منصة مشاركة التهديدات. كلمات عربية للغة APL تلف حزمة pymisp.",
+  "entry": "pymisp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymisp"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymisp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymisp"
+}
